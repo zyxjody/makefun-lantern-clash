@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Clash — Koi vs Crane</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #12081e;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+  }
+  #wrap { width: min(100vw, 177.78vh); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    background: #1b1440;
+    box-shadow: 0 0 60px rgba(255, 122, 47, 0.25);
+  }
+  #note {
+    color: #8d7fb8; font-size: 12px; text-align: center;
+    padding: 8px 12px 0; line-height: 1.5;
+  }
+  #note b { color: #ffd166; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="stage" width="1280" height="720"></canvas>
+  <div id="note">
+    <b>Lantern Clash — Koi vs Crane.</b>
+    P1: A/D move · W jump · S crouch · F light · G heavy · H ember orb &nbsp;·&nbsp;
+    P2: ←/→ move · ↑ jump · ↓ crouch · , light · / heavy · ' feather dart &nbsp;·&nbsp;
+    Hold away to block · Enter start · R rematch · M sound
+  </div>
+</div>
+<noscript><p style="color:#fff;text-align:center">Lantern Clash needs JavaScript to play.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
